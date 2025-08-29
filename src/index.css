@@ -1,0 +1,7 @@
+@import url('./components/app/App.css');
+@import url('./components/todo/Todo.css');
+
+.material-symbols-outlined:hover {
+  cursor: pointer;
+  font-variation-settings: 'FILL' 1;
+}
